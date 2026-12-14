@@ -29,14 +29,14 @@ An accomplished Software Architect based in **Skopje**, with over **15 years of 
 ### 🌍 Last Open Source Contributions
 
 - [symfony/symfony#68665](https://github.com/symfony/symfony/pull/68665) — [FrameworkBundle][HttpKernel][Serializer] Add a `serializer` option to `#[MapRequestPayload]`, `#[MapQueryString]` and `#[Serialize]`, so a single controller or argument can use a named serializer instead of the application default
+- [symfony/symfony#67963](https://github.com/symfony/symfony/pull/67963) — [SecurityBundle] Default the OIDC and OAuth2 token handlers' audience to the URL configured as `resource_metadata.resource`, avoiding duplicate configuration
+- [symfony/symfony#67962](https://github.com/symfony/symfony/pull/67962) — [Form] Review and correct Macedonian (mk) translations
 - [symfony/symfony#67944](https://github.com/symfony/symfony/pull/67944) — [HttpKernel] Release the cache lock when a revalidated response is not stored, which in a long-running worker kept the lock until a restart and answered every other worker with a 503
 - [laravel/framework#62345](https://github.com/laravel/framework/pull/62345) — Respect `Model::preventLazyLoading()` when streaming models with `cursor()`, which used to let strict mode slip
 - [symfony/symfony#67915](https://github.com/symfony/symfony/pull/67915) — [Finder] Fix three bracket expressions `Glob::toRegex()` got wrong, two of which compiled to a regex PCRE refuses
-- [symfony/symfony#67910](https://github.com/symfony/symfony/pull/67910) — [HttpKernel] Regression tests for the `allowed_classes` guards on the three cache files the kernel unserializes
-- [symfony/symfony#67906](https://github.com/symfony/symfony/pull/67906) — [Messenger] Regression test for `setup()` replacing the Doctrine transport's indexes on a table older than the composite one
 - [symfony/symfony#67865](https://github.com/symfony/symfony/pull/67865) — [Form] Only skip the constraints when a `validation_groups` callable returns `false`, so a child whose transformation failed still reports its error
-- [symfony/symfony#67693](https://github.com/symfony/symfony/pull/67693) — [HttpClient] Regression test for `Psr18Client` with a traced client
 - [symfony/symfony#67201](https://github.com/symfony/symfony/pull/67201) — [ErrorHandler] Report attributes whose class does not exist in or below the namespace they are used in, so a forgotten `use` statement no longer leaves the attribute silently doing nothing
+- [symfony/symfony#66870](https://github.com/symfony/symfony/pull/66870) — [Messenger] Add `--stop-when-empty` to `messenger:consume`, so a worker handles the queued messages and exits instead of waiting for new ones
 - [yiisoft/active-record#591](https://github.com/yiisoft/active-record/pull/591) — Add `LazyLoadGuard` and `LazyLoadGuardTrait` to detect N+1 queries: a relation lazy-loaded by a second record of the same result set is logged, or throws in strict mode, naming the relation to eager load
 - [symfony/symfony#66797](https://github.com/symfony/symfony/pull/66797) — [Scheduler] Add `ExcludeTimeOfDayTrigger`, so a recurring task can skip a daily time window such as a nightly maintenance or backup window
 - [symfony/symfony#66782](https://github.com/symfony/symfony/pull/66782) — [Scheduler] Add a `stamps` option to `#[AsCronTask]` and `#[AsPeriodicTask]`, so a scheduled task can carry Messenger stamps
