@@ -28,6 +28,7 @@ An accomplished Software Architect based in **Skopje**, with over **15 years of 
 
 ### 🌍 Last Open Source Contributions
 
+- [yiisoft/db-mysql#478](https://github.com/yiisoft/db-mysql/pull/478) — Fix HY093 in `loadTableForeignKeys()` when prepare emulation is off
 - [yiisoft/active-record#598](https://github.com/yiisoft/active-record/pull/598) — Reset a relation named as a property when the property is unset
 - [symfony/symfony#67696](https://github.com/symfony/symfony/pull/67696) — [Form] Add an `inherit_required` option to `CollectionType` and `PolymorphicCollectionType`, so a collection with `required => false` no longer forces every entry and the prototype to be optional too
 - [symfony/symfony#68665](https://github.com/symfony/symfony/pull/68665) — [FrameworkBundle][HttpKernel][Serializer] Add a `serializer` option to `#[MapRequestPayload]`, `#[MapQueryString]` and `#[Serialize]`, so a single controller or argument can use a named serializer instead of the application default
