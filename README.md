@@ -28,6 +28,7 @@ An accomplished Software Architect based in **Skopje**, with over **15 years of 
 
 ### 🌍 Last Open Source Contributions
 
+- [yiisoft/cache#170](https://github.com/yiisoft/cache/pull/170) — Fix `PrefixedCache::getMultiple()` returning prefixed keys, which made `Cache::psr()->getMultiple()` return the default for every key and a `TagDependency` always read as changed when `PrefixedCache` was the handler
 - [yiisoft/db-mysql#491](https://github.com/yiisoft/db-mysql/pull/491) — Support `$cascade` in `Command::dropTable()`, which used to throw `NotSupportedException`: the table is dropped, then the foreign keys of other tables that still reference it
 - [yiisoft/db-mysql#478](https://github.com/yiisoft/db-mysql/pull/478) — Fix HY093 in `loadTableForeignKeys()` when prepare emulation is off
 - [yiisoft/active-record#598](https://github.com/yiisoft/active-record/pull/598) — Reset a relation named as a property when the property is unset
