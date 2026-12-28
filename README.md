@@ -27,12 +27,12 @@ An accomplished Software Architect based in **Skopje**, with over **15 years of 
 ---
 
 ### 🌍 Last Open Source Contributions
+- [symfony/symfony#67908](https://github.com/symfony/symfony/pull/67908) — [Filesystem] Add `Filesystem::tempDir()` to create a unique temporary directory in one step, without the race between `unlink()` and `mkdir()` that the usual `tempnam()` workaround has
 
 - [yiisoft/cache#170](https://github.com/yiisoft/cache/pull/170) — Fix `PrefixedCache::getMultiple()` returning prefixed keys, which made `Cache::psr()->getMultiple()` return the default for every key and a `TagDependency` always read as changed when `PrefixedCache` was the handler
 - [yiisoft/db-mysql#491](https://github.com/yiisoft/db-mysql/pull/491) — Support `$cascade` in `Command::dropTable()`, which used to throw `NotSupportedException`: the table is dropped, then the foreign keys of other tables that still reference it
 - [yiisoft/db-mysql#478](https://github.com/yiisoft/db-mysql/pull/478) — Fix HY093 in `loadTableForeignKeys()` when prepare emulation is off
 - [yiisoft/active-record#598](https://github.com/yiisoft/active-record/pull/598) — Reset a relation named as a property when the property is unset
-- [symfony/symfony#67908](https://github.com/symfony/symfony/pull/67908) — [Filesystem] Add `Filesystem::tempDir()` to create a unique temporary directory in one step, without the race between `unlink()` and `mkdir()` that the usual `tempnam()` workaround has
 - [symfony/symfony#67696](https://github.com/symfony/symfony/pull/67696) — [Form] Add an `inherit_required` option to `CollectionType` and `PolymorphicCollectionType`, so a collection with `required => false` no longer forces every entry and the prototype to be optional too
 - [symfony/symfony#68665](https://github.com/symfony/symfony/pull/68665) — [FrameworkBundle][HttpKernel][Serializer] Add a `serializer` option to `#[MapRequestPayload]`, `#[MapQueryString]` and `#[Serialize]`, so a single controller or argument can use a named serializer instead of the application default
 - [symfony/symfony#67963](https://github.com/symfony/symfony/pull/67963) — [SecurityBundle] Default the OIDC and OAuth2 token handlers' audience to the URL configured as `resource_metadata.resource`, avoiding duplicate configuration
