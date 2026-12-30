@@ -28,6 +28,8 @@ An accomplished Software Architect based in **Skopje**, with over **15 years of 
 
 ### 🌍 Last Open Source Contributions
 
+- [symfony/symfony#67608](https://github.com/symfony/symfony/pull/67608) — [Scheduler] Add `isolated` and `timeout` options to `#[AsCronTask]` and `#[AsPeriodicTask]`, so a scheduled command can run in its own PHP process and a hanging one no longer holds up the other tasks on the worker
+- [yiisoft/db-mysql#496](https://github.com/yiisoft/db-mysql/pull/496) — Load `CHECK` constraints from `information_schema` in `getTableChecks()` and `getSchemaChecks()`, which used to throw `NotSupportedException`, on MariaDB and MySQL 8.0.16+
 - [symfony/symfony#67908](https://github.com/symfony/symfony/pull/67908) — [Filesystem] Add `Filesystem::tempDir()` to create a unique temporary directory in one step, without the race between `unlink()` and `mkdir()` that the usual `tempnam()` workaround has
 - [yiisoft/cache#170](https://github.com/yiisoft/cache/pull/170) — Fix `PrefixedCache::getMultiple()` returning prefixed keys, which made `Cache::psr()->getMultiple()` return the default for every key and a `TagDependency` always read as changed when `PrefixedCache` was the handler
 - [yiisoft/db-mysql#491](https://github.com/yiisoft/db-mysql/pull/491) — Support `$cascade` in `Command::dropTable()`, which used to throw `NotSupportedException`: the table is dropped, then the foreign keys of other tables that still reference it
