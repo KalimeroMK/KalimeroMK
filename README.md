@@ -28,6 +28,7 @@ An accomplished Software Architect based in **Skopje**, with over **15 years of 
 
 ### 🌍 Last Open Source Contributions
 
+- [symfony/symfony#67981](https://github.com/symfony/symfony/pull/67981) — [SecurityBundle] Add reusable token handlers under `security.token_handlers`, so several `access_token` firewalls can reference one handler by name, each with its own `audience`
 - [symfony/symfony#67608](https://github.com/symfony/symfony/pull/67608) — [Scheduler] Add `isolated` and `timeout` options to `#[AsCronTask]` and `#[AsPeriodicTask]`, so a scheduled command can run in its own PHP process and a hanging one no longer holds up the other tasks on the worker
 - [yiisoft/db-mysql#496](https://github.com/yiisoft/db-mysql/pull/496) — Load `CHECK` constraints from `information_schema` in `getTableChecks()` and `getSchemaChecks()`, which used to throw `NotSupportedException`, on MariaDB and MySQL 8.0.16+
 - [symfony/symfony#67908](https://github.com/symfony/symfony/pull/67908) — [Filesystem] Add `Filesystem::tempDir()` to create a unique temporary directory in one step, without the race between `unlink()` and `mkdir()` that the usual `tempnam()` workaround has
